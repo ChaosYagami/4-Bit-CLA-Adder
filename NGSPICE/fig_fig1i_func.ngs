@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source fig1i_func.sp
+run
+set curplottitle="Chandrahas_2025102044_I6_c_fig1i_registered_function"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I6_c.svg v(ck_a0) v(so0) v(so1) v(so2) v(so3) v(cout) xlabel time ylabel voltage xlimit 0 10n
+quit

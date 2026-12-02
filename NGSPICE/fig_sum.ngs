@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source sum_wave.sp
+run
+set curplottitle="Chandrahas_2025102044_I3_d_SUM_block_function"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I3_d.svg v(c) v(s) xlabel time ylabel voltage xlimit 0 5n
+quit

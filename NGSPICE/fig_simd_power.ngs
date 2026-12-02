@@ -1,0 +1,13 @@
+* Supply currents of the three 8-bit adders over ten cycles
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source ../Blocks/simd8_power.sp
+run
+set noaskquit
+plot i(Vsimd) i(Vbase) i(Vbuf)
+set curplottitle="Chandrahas_2025102044_II5_supply_currents"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_II4_supply_current.svg i(Vsimd) i(Vbase) i(Vbuf) xlabel time ylabel current xlimit 1n 21n
+quit

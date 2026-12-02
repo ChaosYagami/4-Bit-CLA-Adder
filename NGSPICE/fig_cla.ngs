@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source cla_wave.sp
+run
+set curplottitle="Chandrahas_2025102044_I3_c_CLA_block_function"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I3_c.svg v(c0) v(c1) v(c2) v(c3) v(c4) xlabel time ylabel voltage xlimit 0 5n
+quit

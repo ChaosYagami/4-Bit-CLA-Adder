@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source dff_tspc_timing.sp
+run
+set curplottitle="Chandrahas_2025102044_I4_TSPC_DFF_tcq"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I4.svg v(clk) v(d) v(q) xlabel time ylabel voltage xlimit 2.8n 3.6n
+quit

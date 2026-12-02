@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source simd8_delay_pex.sp
+run
+set curplottitle="Chandrahas_2025102044_II4_b_SIMD_handout_delay_postlayout"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_II4_b.svg v(cin0) v(ssimd_7) xlabel time ylabel voltage xlimit 1.9n 3.2n
+quit

@@ -1,0 +1,11 @@
+* Waveform: CLA4 handout-vector delay (schematic)
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source cla4_delay.sp
+run
+set curplottitle="Chandrahas_2025102044_I6_a_CLA4_delay_schematic"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I6_a.svg v(c0) v(s0) v(s1) v(s2) v(s3) v(c4) xlabel time ylabel voltage xlimit 1.9n 2.9n
+quit

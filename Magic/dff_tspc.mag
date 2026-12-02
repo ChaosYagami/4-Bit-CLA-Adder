@@ -1,0 +1,135 @@
+magic
+tech scmos
+timestamp 1795132169
+<< checkpaint >>
+rect -71 -67 511 259
+<< metal1 >>
+rect 0 184 440 192
+rect 0 0 440 8
+<< metal2 >>
+rect 7 71 10 166
+rect 17 63 20 103
+rect 35 61 38 103
+rect 46 80 51 175
+rect 65 63 68 112
+rect 95 71 98 175
+rect 105 63 108 112
+rect 135 71 138 175
+rect 145 63 148 121
+rect 171 61 174 121
+rect 182 80 187 112
+rect 201 63 204 130
+rect 231 71 234 175
+rect 241 63 244 130
+rect 267 61 270 139
+rect 278 80 283 130
+rect 297 63 300 148
+rect 319 71 322 175
+rect 329 63 332 139
+rect 351 71 354 130
+rect 361 63 364 148
+rect 391 71 394 148
+rect 401 63 404 157
+rect 423 71 426 148
+rect 433 63 436 157
+<< m3contact >>
+rect 45 175 52 180
+rect 94 175 99 180
+rect 134 175 139 180
+rect 230 175 235 180
+rect 318 175 323 180
+rect 6 166 11 171
+rect 16 103 21 108
+rect 34 103 39 108
+rect 64 112 69 117
+rect 104 112 109 117
+rect 200 130 205 135
+rect 144 121 149 126
+rect 170 121 175 126
+rect 181 112 188 117
+rect 296 148 301 153
+rect 266 139 271 144
+rect 240 130 245 135
+rect 277 130 284 135
+rect 400 157 405 162
+rect 432 157 437 162
+rect 360 148 365 153
+rect 390 148 395 153
+rect 328 139 333 144
+rect 350 130 355 135
+rect 422 148 427 153
+<< metal3 >>
+rect 52 176 94 179
+rect 99 176 134 179
+rect 139 176 230 179
+rect 235 176 318 179
+rect 405 158 432 161
+rect 301 149 360 152
+rect 365 149 390 152
+rect 395 149 422 152
+rect 271 140 328 143
+rect 205 131 240 134
+rect 245 131 277 134
+rect 284 131 350 134
+rect 149 122 170 125
+rect 69 113 104 116
+rect 109 113 181 116
+rect 21 104 34 107
+use n1  m1
+timestamp 1795126468
+transform 1 0 0 0 1 0
+box -4 0 28 192
+use np  m2
+timestamp 1795132040
+transform 1 0 32 0 1 0
+box -4 0 44 192
+use p1  m3
+timestamp 1795126469
+transform 1 0 88 0 1 0
+box -4 0 28 192
+use n1w  m4
+timestamp 1795126468
+transform 1 0 128 0 1 0
+box -4 0 28 192
+use npw  m5
+timestamp 1795131962
+transform 1 0 168 0 1 0
+box -4 0 44 192
+use p1w  m6
+timestamp 1795126469
+transform 1 0 224 0 1 0
+box -4 0 28 192
+use np  m7
+timestamp 1795132040
+transform 1 0 264 0 1 0
+box -4 0 44 192
+use n1  m8
+timestamp 1795126468
+transform 1 0 312 0 1 0
+box -4 0 28 192
+use p1  m9
+timestamp 1795126469
+transform 1 0 344 0 1 0
+box -4 0 28 192
+use n1  m10n
+timestamp 1795126468
+transform 1 0 384 0 1 0
+box -4 0 28 192
+use p1  m10p
+timestamp 1795126469
+transform 1 0 416 0 1 0
+box -4 0 28 192
+<< labels >>
+rlabel m3contact 8 168 8 168 0 D
+port 1 nsew
+rlabel m3contact 47 177 47 177 0 clk
+port 2 nsew
+rlabel m3contact 402 159 402 159 0 Q
+port 3 nsew
+rlabel metal1 4 188 4 188 0 vdd
+port 4 nsew
+rlabel metal1 4 4 4 4 0 gnd
+port 5 nsew
+<< properties >>
+string FIXED_BBOX 0 0 440 192
+<< end >>

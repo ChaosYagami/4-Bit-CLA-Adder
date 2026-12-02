@@ -1,0 +1,109 @@
+* eval_measurements.ngs : ALL project measurements using NGSPICE only.
+*     ngspice -p < eval_measurements.ngs > results.log 2>&1
+* Every RESULT line below is produced by ngspice's .control language -- no
+* Python, no external calculator.  Source paths are relative to this folder.
+*
+* Sections:
+*   1. Functional check, 4-bit CLA, exhaustive 512 vectors
+*   2. Delay: handout vector and own worst-case vector (CLA macro, schematic)
+*   3. Power: 10-cycle SIMD sequence (schematic)
+*   4. DFF tcq (schematic)
+*   5. Voltage sweep of own worst-case vector (1.8 V -> 0.7 V)
+
+set noaskquit
+
+* ===================================================================
+* 1. EXHAUSTIVE FUNCTIONAL CHECK -- 512 vectors
+* ===================================================================
+source cla4_exhaustive.sp
+echo "===== 1. FUNCTIONAL CHECK (schematic cla4) ====="
+print nchecked errors
+
+* ===================================================================
+* 2. DELAY -- handout vector on CLA macro
+* ===================================================================
+destroy all
+source cla4_delay.sp
+run
+echo "===== 2a. HANDOUT VECTOR (CLA macro, S) ====="
+print s0_hl s1_hl s2_hl s3_hl c4_lh
+print s0_lh s1_lh s2_lh s3_lh c4_hl
+
+* own critical-path vector: A=0000->1000, B=0000->1111, c0=0
+destroy all
+source undervolt_180.sp
+run
+echo "===== 2b. OWN WORST-CASE VECTOR at VDD=1.8V ====="
+print c4_hl iavg
+
+* ===================================================================
+* 3. POWER -- SIMD 8-bit, 10 cycles at 2 ns
+* ===================================================================
+destroy all
+source simd8_power.sp
+run
+echo "===== 3. SIMD POWER (schematic) ====="
+print isimd ibase ibuf psimd pbase pbuf
+
+* ===================================================================
+* 4. DFF TIMING -- tcq rising / falling
+* ===================================================================
+destroy all
+source dff_tspc_timing.sp
+run
+echo "===== 4. TSPC DFF tcq (rising data) ====="
+print tcq clk_edge d_edge qcap
+
+destroy all
+source dff_tspc_timing.sp
+alter Vd pwl = 0 1.8 2n 1.8 2.05n 0 8n 0
+reset
+run
+echo "===== 4b. TSPC DFF tcq (falling data) ====="
+print tcq qcap
+
+* ===================================================================
+* 5. VOLTAGE SWEEP -- one static deck per supply (pure ngspice decks)
+destroy all
+source undervolt_180.sp
+run
+echo "VDD=1.80"
+print c4_hl iavg
+destroy all
+source undervolt_160.sp
+run
+echo "VDD=1.60"
+print c4_hl iavg
+destroy all
+source undervolt_140.sp
+run
+echo "VDD=1.40"
+print c4_hl iavg
+destroy all
+source undervolt_120.sp
+run
+echo "VDD=1.20"
+print c4_hl iavg
+destroy all
+source undervolt_100.sp
+run
+echo "VDD=1.00"
+print c4_hl iavg
+destroy all
+source undervolt_090.sp
+run
+echo "VDD=0.90"
+print c4_hl iavg
+destroy all
+source undervolt_080.sp
+run
+echo "VDD=0.80"
+print c4_hl iavg
+destroy all
+source undervolt_070.sp
+run
+echo "VDD=0.70"
+print c4_hl iavg
+
+echo "===== END OF ALL MEASUREMENTS ====="
+quit

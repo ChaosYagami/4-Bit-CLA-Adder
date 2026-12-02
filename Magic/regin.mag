@@ -1,0 +1,144 @@
+magic
+tech scmos
+timestamp 1795185072
+<< checkpaint >>
+rect -71 -67 4191 259
+<< metal1 >>
+rect 0 184 4120 192
+rect 0 0 4120 8
+<< metal2 >>
+rect 6 54 10 171
+rect 400 45 404 162
+rect 466 54 470 171
+rect 860 45 864 162
+rect 926 54 930 171
+rect 1320 45 1324 162
+rect 1386 54 1390 171
+rect 1780 45 1784 162
+rect 1846 54 1850 171
+rect 2240 45 2244 162
+rect 2306 54 2310 171
+rect 2700 45 2704 162
+rect 2766 54 2770 171
+rect 3160 45 3164 162
+rect 3226 54 3230 171
+rect 3620 45 3624 162
+rect 3686 54 3690 171
+rect 4080 45 4084 162
+<< m3contact >>
+rect 5 49 11 54
+rect 465 49 471 54
+rect 925 49 931 54
+rect 1385 49 1391 54
+rect 1845 49 1851 54
+rect 2305 49 2311 54
+rect 2765 49 2771 54
+rect 3225 49 3231 54
+rect 3685 49 3691 54
+rect 399 40 405 45
+rect 859 40 865 45
+rect 1319 40 1325 45
+rect 1779 40 1785 45
+rect 2239 40 2245 45
+rect 2699 40 2705 45
+rect 3159 40 3165 45
+rect 3619 40 3625 45
+rect 4079 40 4085 45
+use dff_tspc  r0 ../Cells
+timestamp 1795132169
+transform 1 0 0 0 1 0
+box -4 0 444 192
+use dff_tspc  r1
+timestamp 1795132169
+transform 1 0 460 0 1 0
+box -4 0 444 192
+use dff_tspc  r2
+timestamp 1795132169
+transform 1 0 920 0 1 0
+box -4 0 444 192
+use dff_tspc  r3
+timestamp 1795132169
+transform 1 0 1380 0 1 0
+box -4 0 444 192
+use dff_tspc  r4
+timestamp 1795132169
+transform 1 0 1840 0 1 0
+box -4 0 444 192
+use dff_tspc  r5
+timestamp 1795132169
+transform 1 0 2300 0 1 0
+box -4 0 444 192
+use dff_tspc  r6
+timestamp 1795132169
+transform 1 0 2760 0 1 0
+box -4 0 444 192
+use dff_tspc  r7
+timestamp 1795132169
+transform 1 0 3220 0 1 0
+box -4 0 444 192
+use dff_tspc  r8
+timestamp 1795132169
+transform 1 0 3680 0 1 0
+box -4 0 444 192
+<< labels >>
+rlabel m3contact 7 51 7 51 0 d0
+port 1 nsew
+rlabel m3contact 467 51 467 51 0 d1
+port 2 nsew
+rlabel m3contact 927 51 927 51 0 d2
+port 3 nsew
+rlabel m3contact 1387 51 1387 51 0 d3
+port 4 nsew
+rlabel m3contact 1847 51 1847 51 0 d4
+port 5 nsew
+rlabel m3contact 2307 51 2307 51 0 d5
+port 6 nsew
+rlabel m3contact 2767 51 2767 51 0 d6
+port 7 nsew
+rlabel m3contact 3227 51 3227 51 0 d7
+port 8 nsew
+rlabel m3contact 3687 51 3687 51 0 d8
+port 9 nsew
+rlabel space 47 177 47 177 0 clk0
+port 10 nsew
+rlabel space 507 177 507 177 0 clk1
+port 11 nsew
+rlabel space 967 177 967 177 0 clk2
+port 12 nsew
+rlabel space 1427 177 1427 177 0 clk3
+port 13 nsew
+rlabel space 1887 177 1887 177 0 clk4
+port 14 nsew
+rlabel space 2347 177 2347 177 0 clk5
+port 15 nsew
+rlabel space 2807 177 2807 177 0 clk6
+port 16 nsew
+rlabel space 3267 177 3267 177 0 clk7
+port 17 nsew
+rlabel space 3727 177 3727 177 0 clk8
+port 18 nsew
+rlabel m3contact 401 42 401 42 0 q0
+port 19 nsew
+rlabel m3contact 861 42 861 42 0 q1
+port 20 nsew
+rlabel m3contact 1321 42 1321 42 0 q2
+port 21 nsew
+rlabel m3contact 1781 42 1781 42 0 q3
+port 22 nsew
+rlabel m3contact 2241 42 2241 42 0 q4
+port 23 nsew
+rlabel m3contact 2701 42 2701 42 0 q5
+port 24 nsew
+rlabel m3contact 3161 42 3161 42 0 q6
+port 25 nsew
+rlabel m3contact 3621 42 3621 42 0 q7
+port 26 nsew
+rlabel m3contact 4081 42 4081 42 0 q8
+port 27 nsew
+rlabel metal1 4 188 4 188 0 vdd
+port 28 nsew
+rlabel metal1 4 4 4 4 0 gnd
+port 29 nsew
+<< properties >>
+string FIXED_BBOX 0 0 4120 192
+<< end >>

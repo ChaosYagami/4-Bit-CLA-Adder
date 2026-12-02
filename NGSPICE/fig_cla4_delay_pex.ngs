@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source cla4_delay_pex.sp
+run
+set curplottitle="Chandrahas_2025102044_I6_b_CLA4_delay_postlayout"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I6_b.svg v(c0) v(s0) v(s1) v(s2) v(s3) v(c4) xlabel time ylabel voltage xlimit 1.9n 2.9n
+quit

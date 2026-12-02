@@ -1,0 +1,10 @@
+set hcopydevtype=svg
+set hcopypscolor=1
+set color0=white
+set color1=black
+set xbrushwidth=3
+source pg_wave.sp
+run
+set curplottitle="Chandrahas_2025102044_I3_b_PG_block_function"
+hardcopy ../../Figures/Waveforms/Chandrahas_2025102044_I3_b.svg v(a) v(b) v(gb) v(tb) v(p) v(pb) xlabel time ylabel voltage xlimit 0 5n
+quit

@@ -1,0 +1,159 @@
+$date
+	Sun Nov 22 17:56:09 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_cla4_top_wave $end
+$var wire 4 ! sum_q [3:0] $end
+$var wire 1 " cout_q $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % c0 $end
+$var reg 1 & clk $end
+$var reg 1 ' en $end
+$var integer 32 ( errors [31:0] $end
+$scope module dut $end
+$var wire 4 ) a [3:0] $end
+$var wire 4 * b [3:0] $end
+$var wire 1 % c0 $end
+$var wire 1 & clk $end
+$var wire 1 ' en $end
+$var wire 4 + s [3:0] $end
+$var wire 1 , co $end
+$var reg 4 - a_q [3:0] $end
+$var reg 4 . b_q [3:0] $end
+$var reg 1 / c0_q $end
+$var reg 1 " cout_q $end
+$var reg 4 0 sum_q [3:0] $end
+$scope module adder $end
+$var wire 4 1 a [3:0] $end
+$var wire 4 2 b [3:0] $end
+$var wire 1 / cin $end
+$var reg 5 3 c [4:0] $end
+$var reg 1 , cout $end
+$var reg 4 4 g [3:0] $end
+$var reg 4 5 p [3:0] $end
+$var reg 4 6 sum [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx 6
+bx 5
+bx 4
+bx 3
+b0 2
+b0 1
+b0 0
+0/
+b0 .
+b0 -
+x,
+bx +
+b0 *
+b0 )
+b0 (
+1'
+0&
+0%
+b0 $
+b0 #
+0"
+b0 !
+$end
+#5000
+1,
+b0 +
+b0 6
+b11111 3
+b0 4
+b1111 5
+x"
+bx !
+bx 0
+1/
+b1111 -
+b1111 1
+1%
+b1111 #
+b1111 )
+1&
+#10000
+0&
+#15000
+0,
+b10 +
+b10 6
+b10 3
+b1 4
+b0 5
+1"
+b0 !
+b0 0
+0/
+b1 .
+b1 2
+b1 -
+b1 1
+1&
+0%
+b1 $
+b1 *
+b1 #
+b1 )
+#20000
+0&
+#25000
+1,
+b0 +
+b0 6
+b10000 3
+b1000 4
+0"
+b10 !
+b10 0
+b1000 .
+b1000 2
+b1000 -
+b1000 1
+1&
+b1000 $
+b1000 *
+b1000 #
+b1000 )
+#30000
+0&
+#35000
+0,
+b0 3
+b0 4
+1"
+b0 !
+b0 0
+b0 .
+b0 2
+b0 -
+b0 1
+1&
+b0 $
+b0 *
+b0 #
+b0 )
+#40000
+0&
+#45000
+0"
+1&
+#50000
+0&
+#55000
+1&
